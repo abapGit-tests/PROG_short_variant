@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_PROG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <PROGDIR>
+    <NAME>ZABAPGIT_TEST_SHORT_VARIANT_01</NAME>
+    <DBAPL>S</DBAPL>
+    <SUBC>1</SUBC>
+    <FIXPT>X</FIXPT>
+    <LDBNAME>D$S</LDBNAME>
+    <UCCHECK>X</UCCHECK>
+   </PROGDIR>
+   <VARIS>
+    <item>
+     <VARIANT>CUS&amp;SHORTVAR01</VARIANT>
+     <ENVIRONMNT>A</ENVIRONMNT>
+     <VARISCREENS>
+      <RSDYNNR>
+       <DYNNR>*</DYNNR>
+      </RSDYNNR>
+     </VARISCREENS>
+     <OBJECTS>
+      <VANZ>
+       <NAME>P_ID</NAME>
+       <KIND>P</KIND>
+       <OLEN>36</OLEN>
+       <FROM>1</FROM>
+       <TO>1</TO>
+       <INVISIBLE>N</INVISIBLE>
+      </VANZ>
+      <VANZ>
+       <NAME>P_NAME</NAME>
+       <KIND>P</KIND>
+       <OLEN>30</OLEN>
+       <FROM>2</FROM>
+       <TO>2</TO>
+      </VANZ>
+     </OBJECTS>
+     <VALUES>
+      <RSPARAMSL_255>
+       <SELNAME>P_ID</SELNAME>
+       <KIND>P</KIND>
+       <LOW>000000000000000000000000000000000000</LOW>
+      </RSPARAMSL_255>
+      <RSPARAMSL_255>
+       <SELNAME>P_NAME</SELNAME>
+       <KIND>P</KIND>
+       <LOW>Short value</LOW>
+      </RSPARAMSL_255>
+     </VALUES>
+     <TEXTS>
+      <item>
+       <LANGU>E</LANGU>
+       <VTEXT>Short value test 01</VTEXT>
+      </item>
+     </TEXTS>
+    </item>
+   </VARIS>
+   <TPOOL>
+    <item>
+     <ID>R</ID>
+     <ENTRY>Short variant values test 01</ENTRY>
+     <LENGTH>28</LENGTH>
+    </item>
+   </TPOOL>
+  </asx:values>
+ </asx:abap>
+</abapGit>
